@@ -8,9 +8,3 @@ dependencies {
     modApi(sharedLibs.tooltipinsights.fabric)
     include(sharedLibs.tooltipinsights.fabric)
 }
-
-multiloader {
-    mixins {
-        clientMixin("GuiGraphicsFabricMixin")
-    }
-}
